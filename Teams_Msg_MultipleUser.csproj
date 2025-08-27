@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<OutputType>Exe</OutputType>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<UserSecretsId>dotnet-TeamsMsgService_sp-1ac94e07-3d3c-4e90-90b2-58fba5d60841</UserSecretsId>
+		<UseWindowsService>true</UseWindowsService>
+		<!-- ✅ This line is required -->
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" Version="1.14.1" />
+		<PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.2" />
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.7" />
+		<PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="8.0.1" />
+		<PackageReference Include="Microsoft.Graph" Version="5.85.0" />
+		<PackageReference Include="WindowsServiceFramework.Extensions" Version="2018.10.15.14" />
+	</ItemGroup>
+
+</Project>
